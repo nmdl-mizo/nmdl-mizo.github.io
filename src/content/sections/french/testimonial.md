@@ -8,7 +8,7 @@ testimonials:
   - name: "2026, Nov."
     designation: ""
     avatar: ""
-    content: "<b>外挿誤差を3分の1以下に．</b> 表現学習と物性予測を分離する転移学習により，評価した外挿テストでCGCNNに対する予測誤差を68%削減しました．杉浦・溝口による研究成果が<b>PRX Intelligence</b>に掲載され，プレスリリースしました．[**Open Access**](https://journals.aps.org/prxintelligence/abstract/10.1103/pbrg-x848), [**Press Release**](https://www.eurekalert.org/news-releases/1152730)"
+    content: "<b>外挿誤差を3分の1以下に．</b> 表現学習と物性予測を分離する転移学習により，評価した外挿テストでCGCNNに対する予測誤差を68%削減しました．この研究成果が<b>PRX Intelligence</b>に掲載され，プレスリリースしました．[**Open Access**](https://journals.aps.org/prxintelligence/abstract/10.1103/pbrg-x848), [**Press Release**](https://www.eurekalert.org/news-releases/1152730)"
 
   - name: "2026, Oct."
     designation: ""

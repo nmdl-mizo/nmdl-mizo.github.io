@@ -8,7 +8,7 @@ testimonials:
   - name: "2026, Nov."
     designation: ""
     avatar: ""
-    content: "<b>Extrapolation error cut to less than one-third.</b> Our decoupled transfer learning approach reduced prediction error by 68% compared with CGCNN in the evaluated extrapolation test. The paper by T. Sugiura and T. Mizoguchi has been published in <b>PRX Intelligence</b>, with a press release. [**Open Access**](https://journals.aps.org/prxintelligence/abstract/10.1103/pbrg-x848), [**Press Release**](https://www.eurekalert.org/news-releases/1152730)"
+    content: "<b>Extrapolation error cut to less than one-third.</b> Our decoupled transfer learning approach reduced prediction error by 68% compared with CGCNN in the evaluated extrapolation test. This work has been published in <b>PRX Intelligence</b>, with a press release. [**Open Access**](https://journals.aps.org/prxintelligence/abstract/10.1103/pbrg-x848), [**Press Release**](https://www.eurekalert.org/news-releases/1152730)"
 
   - name: "2026, Oct."
     designation: ""
