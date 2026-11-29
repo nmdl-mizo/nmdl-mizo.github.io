@@ -8,6 +8,11 @@ testimonials:
   - name: "2026, Nov."
     designation: ""
     avatar: ""
+    content: "ScAlNの抗電界低減の起源を，構造の軟化と動的な原子相関の相乗効果から明らかにした研究成果が，<b>npj Comp. Mater.</b>に掲載決定しました．[**arxiv**](https://arxiv.org/abs/2603.18710)"
+
+  - name: "2026, Nov."
+    designation: ""
+    avatar: ""
     content: "<b>外挿誤差を3分の1以下に．</b> 表現学習と物性予測を分離する転移学習により，評価した外挿テストでCGCNNに対する予測誤差を68%削減しました．この研究成果が<b>PRX Intelligence</b>に掲載され，プレスリリースしました．[**Open Access**](https://journals.aps.org/prxintelligence/abstract/10.1103/pbrg-x848), [**Press Release**](https://www.eurekalert.org/news-releases/1152730)"
 
   - name: "2026, Oct."
