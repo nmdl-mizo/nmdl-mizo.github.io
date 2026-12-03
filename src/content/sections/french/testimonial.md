@@ -5,6 +5,16 @@ description: "<b><u> [過去のニュース](/news) <br>[LinkedIn ↗](https://w
 
 # Testimonials
 testimonials:
+  - name: "研究室への来訪"
+    designation: ""
+    avatar: ""
+    content: "<b>NVIDIAの皆さまが来訪</b><br>Simon See氏（Global Head of NVIDIA AI Technology Center），Charles Cheung氏，Akihiro Kishimoto氏（Japan Lead Scientist）をはじめ，NVIDIAの皆さまをお迎えしました．AIを活用した材料研究における今後の共同研究に向けて，実りある議論を行いました．[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2128517722728280267)"
+
+  - name: "研究室への来訪"
+    designation: ""
+    avatar: ""
+    content: "<b>スウェーデン・Chalmers工科大学からの来訪</b><br>スウェーデンのChalmers工科大学からAnders Hellman氏とIsak Bengtsson氏をお迎えしました．AIを活用した材料研究における今後の共同研究について，活発な意見交換を行いました．[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2128339550598766998)"
+
   - name: "2026, Nov."
     designation: ""
     avatar: ""

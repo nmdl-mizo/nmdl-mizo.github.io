@@ -5,6 +5,16 @@ description: "<b><u> [Previous News](/en/news)<br>[LinkedIn ↗](https://www.lin
 
 # Testimonials
 testimonials:
+  - name: "Lab visitors"
+    designation: ""
+    avatar: ""
+    content: "<b>Visitors from NVIDIA</b><br>We welcomed Simon See (Global Head of NVIDIA AI Technology Center), Charles Cheung, Akihiro Kishimoto (Japan Lead Scientist), and their NVIDIA colleagues. We had fruitful discussions on future collaborations in AI-driven materials research. [**View on X ↗**](https://x.com/nmdl_mizo/status/2128517722728280267)"
+
+  - name: "Lab visitors"
+    designation: ""
+    avatar: ""
+    content: "<b>Visitors from Chalmers University of Technology, Sweden</b><br>We welcomed Anders Hellman and Isak Bengtsson from Chalmers University of Technology and discussed future collaborations in AI-driven materials research. [**View on X ↗**](https://x.com/nmdl_mizo/status/2128339550598766998)"
+
   - name: "2026, Nov."
     designation: ""
     avatar: ""
