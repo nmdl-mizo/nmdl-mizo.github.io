@@ -5,6 +5,16 @@ description: "<b><u> [過去のニュース](/news) <br>[LinkedIn ↗](https://w
 
 # Testimonials
 testimonials:
+  - name: "2026, Dec."
+    designation: ""
+    avatar: ""
+    content: "ボストンの<b>MRS</b>に参加し，研究発表や議論から多くの刺激を受けました．[**X ↗**](https://x.com/nmdl_mizo/status/2133080125810086207)"
+
+  - name: "2026, Dec."
+    designation: ""
+    avatar: ""
+    content: "シドニーの<b>NeurIPS 2026 Workshops（AI4Science・AI4Materials）</b>に参加しました．[**X ↗**](https://x.com/nmdl_mizo/status/2133082893694153005)"
+
   - name: "研究室への来訪"
     designation: ""
     avatar: ""
