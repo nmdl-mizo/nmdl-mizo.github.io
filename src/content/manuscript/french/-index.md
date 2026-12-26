@@ -7,15 +7,26 @@ draft: false
 ---
  <p align="right"> **Bold** *indicates Mizoguchi Lab. member.* </p>
  
+1.  **溝口照康**  
+    in preparation
+
 1.  **K. Ueyama**, **I. Okuda**, and **T. Mizoguchi**  
     under preparation
 
-1.  **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, and **T. Mizoguchi**  
+1.  **溝口照康**，**杉浦祐**  
+    現代化学，Submitted
+
+1.  **溝口照康**  
     Submitted
 
-1.  **Invited Review**  
-    **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
+1.  **R. Sahashi**, **P.-Y. Chen**, and **T. Mizoguchi**  
     Submitted
+
+1.  **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, **Y. Wang**, and **T. Mizoguchi**  
+    Submitted
+
+1.  **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
+    "Invited Review" Submitted
 
 1.  **K. Miyamoto**, **I. Okuda**, **I. Takahara**, and **T. Mizoguchi**  
     Submitted
