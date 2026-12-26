@@ -8,6 +8,11 @@ testimonials:
   - name: "2026, Dec."
     designation: ""
     avatar: ""
+    content: "<b>Best Presentation Award for our student project!</b><br>Our 2026 materials engineering independent research project explored smart materials for a Physical AI chef. The students' ideas and hard work earned the top presentation award. Congratulations to everyone, and thank you for all your efforts! [**View on X ↗**](https://x.com/nmdl_mizo/status/2136771248030171295)"
+
+  - name: "2026, Dec."
+    designation: ""
+    avatar: ""
     content: "We attended <b>MRS Boston</b> for inspiring science and stimulating discussions. [**X ↗**](https://x.com/nmdl_mizo/status/2133080125810086207)"
 
   - name: "2026, Dec."

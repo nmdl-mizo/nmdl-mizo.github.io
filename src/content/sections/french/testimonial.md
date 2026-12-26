@@ -8,6 +8,11 @@ testimonials:
   - name: "2026, Dec."
     designation: ""
     avatar: ""
+    content: "<b>マテリアル工学自由研究で最優秀発表賞を受賞しました！</b><br>2026年度のテーマは「スマートマテリアル」．フィジカルAIシェフの実現に必要な材料を，学生の皆さんが考えました．皆さんの頑張りが，うれしい受賞につながりました．おめでとうございます！そして，お疲れさまでした！[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2136771248030171295)"
+
+  - name: "2026, Dec."
+    designation: ""
+    avatar: ""
     content: "ボストンの<b>MRS</b>に参加し，研究発表や議論から多くの刺激を受けました．[**X ↗**](https://x.com/nmdl_mizo/status/2133080125810086207)"
 
   - name: "2026, Dec."
