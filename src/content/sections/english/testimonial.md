@@ -5,6 +5,11 @@ description: "<b><u> [Previous News](/en/news)<br>[LinkedIn ↗](https://www.lin
 
 # Testimonials
 testimonials:
+  - name: "Lab life"
+    designation: ""
+    avatar: ""
+    content: "<b>Year-end lab gathering!</b><br>We held our lab's year-end gathering. Thank you, everyone, for all your hard work this year. Here's to another great year together! [**View on X ↗**](https://x.com/nmdl_mizo/status/2136768428526706697)"
+
   - name: "2026, Dec."
     designation: ""
     avatar: ""

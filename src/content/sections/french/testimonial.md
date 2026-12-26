@@ -5,6 +5,11 @@ description: "<b><u> [過去のニュース](/news) <br>[LinkedIn ↗](https://w
 
 # Testimonials
 testimonials:
+  - name: "研究室の日常"
+    designation: ""
+    avatar: ""
+    content: "<b>研究室の忘年会を開きました！</b><br>今年も皆さんお疲れさまでした．来年もよろしくお願いします！[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2136768428526706697)"
+
   - name: "2026, Dec."
     designation: ""
     avatar: ""
