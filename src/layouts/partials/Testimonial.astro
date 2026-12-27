@@ -1,13 +1,9 @@
 ---
 import { markdownify } from "@/lib/utils/textConverter";
 import ImageMod from "@/components/ImageMod.astro";
-import { newsReadingDelay } from "@/lib/utils/newsReadingDelay.mjs";
 const { testimonial } = Astro.props;
 const isEnglish = Astro.params.lang === "en";
-const labels = isEnglish
-  ? { pause: "Pause autoplay", play: "Play autoplay", previous: "Previous", next: "Next", start: "Back to start", hint: "Hover or focus a news link to pause. Swiping switches to manual reading.", region: "Laboratory news" }
-  : { pause: "自動送りを停止", play: "自動送りを再生", previous: "前へ", next: "次へ", start: "先頭へ", hint: "マウスを重ねたり記事リンクを選択すると一時停止します．スワイプ後は手動送りになります．", region: "研究室のニュース" };
-const readingDelays = testimonial.data.testimonials.map((item: { content: string }) => newsReadingDelay(item.content));
+const regionLabel = isEnglish ? "Laboratory news" : "研究室のニュース";
 ---
 
 {
@@ -20,14 +16,7 @@ const readingDelays = testimonial.data.testimonials.map((item: { content: string
             <p set:html={markdownify(testimonial.data.description)} />
           </div>
           <div class="col-12">
-            <div class="mb-5 flex flex-wrap items-center justify-center gap-3" role="group" aria-label={labels.region}>
-              <button type="button" class="news-control" data-news-start>{labels.start}</button>
-              <button type="button" class="news-control" data-news-previous>{labels.previous}</button>
-              <button type="button" class="news-control" data-news-toggle data-pause-label={labels.pause} data-play-label={labels.play} aria-pressed="false">{labels.pause}</button>
-              <button type="button" class="news-control" data-news-next>{labels.next}</button>
-            </div>
-            <p class="mb-5 text-center text-sm">{labels.hint}</p>
-            <div class="swiper testimonial-slider" role="region" aria-label={labels.region}>
+            <div class="swiper testimonial-slider" role="region" aria-label={regionLabel}>
               <div class="swiper-wrapper">
                 {testimonial.data.testimonials.map(
                   (item: {
@@ -36,7 +25,7 @@ const readingDelays = testimonial.data.testimonials.map((item: { content: string
                     name: string;
                     designation: string;
                   }, index: number) => (
-                    <div class="swiper-slide" data-news-start-card={index === 0 ? "true" : undefined} data-swiper-autoplay={index === 0 ? 12000 : Math.max(...readingDelays.slice(index, index + 3))}>
+                    <div class="swiper-slide" data-news-start-card={index === 0 ? "true" : undefined}>
                       <div class:list={["rounded-lg bg-theme-light px-7 py-10 dark:bg-darkmode-theme-light", { "news-start-card": index === 0 }]}>
                         <div class="text-dark dark:text-white">
                           <svg
@@ -101,8 +90,6 @@ const readingDelays = testimonial.data.testimonials.map((item: { content: string
 </script>
 
 <style>
-  .news-control { min-height: 44px; padding: 0.6rem 1rem; border: 1px solid currentColor; border-radius: 0.35rem; font-size: 0.875rem; }
-  .news-control:hover { text-decoration: underline; }
-  .news-control:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
   .news-start-card { border: 2px solid currentColor; }
 </style>
