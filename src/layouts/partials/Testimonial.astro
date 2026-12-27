@@ -1,12 +1,18 @@
 ---
 import { markdownify } from "@/lib/utils/textConverter";
 import ImageMod from "@/components/ImageMod.astro";
+import { newsReadingDelay } from "@/lib/utils/newsReadingDelay.mjs";
 const { testimonial } = Astro.props;
+const isEnglish = Astro.params.lang === "en";
+const labels = isEnglish
+  ? { pause: "Pause autoplay", play: "Play autoplay", previous: "Previous", next: "Next", start: "Back to start", hint: "Hover or focus a news link to pause. Swiping switches to manual reading.", region: "Laboratory news" }
+  : { pause: "自動送りを停止", play: "自動送りを再生", previous: "前へ", next: "次へ", start: "先頭へ", hint: "マウスを重ねたり記事リンクを選択すると一時停止します．スワイプ後は手動送りになります．", region: "研究室のニュース" };
+const readingDelays = testimonial.data.testimonials.map((item: { content: string }) => newsReadingDelay(item.content));
 ---
 
 {
   testimonial.data.enable && (
-    <section class="section">
+    <section class="section" data-news-section>
       <div class="container">
         <div class="row">
           <div class="mx-auto mb-12 text-center md:col-10 lg:col-8 xl:col-6">
@@ -14,7 +20,14 @@ const { testimonial } = Astro.props;
             <p set:html={markdownify(testimonial.data.description)} />
           </div>
           <div class="col-12">
-            <div class="swiper testimonial-slider">
+            <div class="mb-5 flex flex-wrap items-center justify-center gap-3" role="group" aria-label={labels.region}>
+              <button type="button" class="news-control" data-news-start>{labels.start}</button>
+              <button type="button" class="news-control" data-news-previous>{labels.previous}</button>
+              <button type="button" class="news-control" data-news-toggle data-pause-label={labels.pause} data-play-label={labels.play} aria-pressed="false">{labels.pause}</button>
+              <button type="button" class="news-control" data-news-next>{labels.next}</button>
+            </div>
+            <p class="mb-5 text-center text-sm">{labels.hint}</p>
+            <div class="swiper testimonial-slider" role="region" aria-label={labels.region}>
               <div class="swiper-wrapper">
                 {testimonial.data.testimonials.map(
                   (item: {
@@ -22,9 +35,9 @@ const { testimonial } = Astro.props;
                     content: string;
                     name: string;
                     designation: string;
-                  }) => (
-                    <div class="swiper-slide">
-                      <div class="rounded-lg bg-theme-light px-7 py-10 dark:bg-darkmode-theme-light">
+                  }, index: number) => (
+                    <div class="swiper-slide" data-news-start-card={index === 0 ? "true" : undefined} data-swiper-autoplay={index === 0 ? 12000 : Math.max(...readingDelays.slice(index, index + 3))}>
+                      <div class:list={["rounded-lg bg-theme-light px-7 py-10 dark:bg-darkmode-theme-light", { "news-start-card": index === 0 }]}>
                         <div class="text-dark dark:text-white">
                           <svg
                             width="0"
@@ -45,16 +58,16 @@ const { testimonial } = Astro.props;
                         />
                         <div class="mt-11 flex items-center">
                           <div class="text-dark dark:text-white">
-                            <ImageMod
+                            {item.avatar && <ImageMod
                               height={50}
                               width={50}
                               class="rounded-full"
                               src={item.avatar}
                               alt={item.name}
                               format="webp"
-                            />
+                            />}
                           </div>
-                          <div class="ml-4">
+                          <div class:list={{ "ml-4": !!item.avatar }}>
                             <h3
                               set:text={item.name}
                               class="h5 font-primary font-semibold"
@@ -80,35 +93,16 @@ const { testimonial } = Astro.props;
 }
 
 <script>
-  import { Swiper } from "swiper";
   import "swiper/css";
   import "swiper/css/pagination";
-  import { Autoplay, Pagination } from "swiper/modules";
-
-  // astro:page-load event is fired when the page is loaded
-  document.addEventListener("astro:page-load", () => {
-    new Swiper(".testimonial-slider", {
-      modules: [Pagination, Autoplay],
-      spaceBetween: 24,
-      loop: true,
-      centeredSlides: true,
-      autoplay: {
-        delay: 2500,
-        disableOnInteraction: false,
-      },
-      pagination: {
-        el: ".testimonial-slider-pagination",
-        type: "bullets",
-        clickable: true,
-      },
-      breakpoints: {
-        768: {
-          slidesPerView: 2,
-        },
-        992: {
-          slidesPerView: 3,
-        },
-      },
-    });
-  });
+  import { initializeNewsSliders, destroyNewsSliders } from "@/lib/newsSlider";
+  document.addEventListener("astro:page-load", initializeNewsSliders);
+  document.addEventListener("astro:before-swap", destroyNewsSliders);
 </script>
+
+<style>
+  .news-control { min-height: 44px; padding: 0.6rem 1rem; border: 1px solid currentColor; border-radius: 0.35rem; font-size: 0.875rem; }
+  .news-control:hover { text-decoration: underline; }
+  .news-control:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+  .news-start-card { border: 2px solid currentColor; }
+</style>

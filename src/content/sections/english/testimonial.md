@@ -5,13 +5,18 @@ description: "<b><u> [Previous News](/en/news)<br>[LinkedIn ↗](https://www.lin
 
 # Testimonials
 testimonials:
+  - name: "2026. NEWS"
+    designation: ""
+    avatar: ""
+    content: "<b>START</b><br>Catch up on the latest news at your own pace."
+
   - name: "2026, Dec."
     designation: ""
     avatar: ""
     content: "<b>Best Presentation Award for our student project!</b><br>Our 2026 materials engineering independent research project explored smart materials for a Physical AI chef. The students' ideas and hard work earned the top presentation award. Congratulations to everyone, and thank you for all your efforts! [**View on X ↗**](https://x.com/nmdl_mizo/status/2136771248030171295)"
 
-  - name: "Lab life"
-    designation: ""
+  - name: "2026, Dec."
+    designation: "Lab life"
     avatar: ""
     content: "<b>Year-end lab gathering!</b><br>We held our lab's year-end gathering. Thank you, everyone, for all your hard work this year. Here's to another great year together! [**View on X ↗**](https://x.com/nmdl_mizo/status/2136803933092008203)"
 
@@ -25,13 +30,13 @@ testimonials:
     avatar: ""
     content: "We attended the <b>NeurIPS 2026 AI4Science and AI4Materials workshops</b> in Sydney. [**X ↗**](https://x.com/nmdl_mizo/status/2133082893694153005)"
 
-  - name: "Lab visitors"
-    designation: ""
+  - name: "2026, Dec. (posted)"
+    designation: "Lab visitors"
     avatar: ""
     content: "<b>Visitors from NVIDIA</b><br>We welcomed Simon See (Global Head of NVIDIA AI Technology Center), Charles Cheung, Akihiro Kishimoto (Japan Lead Scientist), and their NVIDIA colleagues. We had fruitful discussions on future collaborations in AI-driven materials research. [**View on X ↗**](https://x.com/nmdl_mizo/status/2128517722728280267)"
 
-  - name: "Lab visitors"
-    designation: ""
+  - name: "2026, Dec. (posted)"
+    designation: "Lab visitors"
     avatar: ""
     content: "<b>Visitors from Chalmers University of Technology, Sweden</b><br>We welcomed Anders Hellman and Isak Bengtsson from Chalmers University of Technology and discussed future collaborations in AI-driven materials research. [**View on X ↗**](https://x.com/nmdl_mizo/status/2128339550598766998)"
 

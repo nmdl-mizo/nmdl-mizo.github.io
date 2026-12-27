@@ -5,13 +5,18 @@ description: "<b><u> [過去のニュース](/news) <br>[LinkedIn ↗](https://w
 
 # Testimonials
 testimonials:
+  - name: "2026. NEWS"
+    designation: ""
+    avatar: ""
+    content: "<b>START</b><br>最新ニュースを，ご自分のペースでご覧ください．"
+
   - name: "2026, Dec."
     designation: ""
     avatar: ""
     content: "<b>マテリアル工学自由研究で最優秀発表賞を受賞しました！</b><br>2026年度のテーマは「スマートマテリアル」．フィジカルAIシェフの実現に必要な材料を，学生の皆さんが考えました．皆さんの頑張りが，うれしい受賞につながりました．おめでとうございます！そして，お疲れさまでした！[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2136771248030171295)"
 
-  - name: "研究室の日常"
-    designation: ""
+  - name: "2026, Dec."
+    designation: "研究室の日常"
     avatar: ""
     content: "<b>研究室の忘年会を開きました！</b><br>今年も皆さんお疲れさまでした．来年もよろしくお願いします！[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2136803933092008203)"
 
@@ -25,13 +30,13 @@ testimonials:
     avatar: ""
     content: "シドニーの<b>NeurIPS 2026 Workshops（AI4Science・AI4Materials）</b>に参加しました．[**X ↗**](https://x.com/nmdl_mizo/status/2133082893694153005)"
 
-  - name: "研究室への来訪"
-    designation: ""
+  - name: "2026, Dec.（投稿）"
+    designation: "研究室への来訪"
     avatar: ""
     content: "<b>NVIDIAの皆さまが来訪</b><br>Simon See氏（Global Head of NVIDIA AI Technology Center），Charles Cheung氏，Akihiro Kishimoto氏（Japan Lead Scientist）をはじめ，NVIDIAの皆さまをお迎えしました．AIを活用した材料研究における今後の共同研究に向けて，実りある議論を行いました．[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2128517722728280267)"
 
-  - name: "研究室への来訪"
-    designation: ""
+  - name: "2026, Dec.（投稿）"
+    designation: "研究室への来訪"
     avatar: ""
     content: "<b>スウェーデン・Chalmers工科大学からの来訪</b><br>スウェーデンのChalmers工科大学からAnders Hellman氏とIsak Bengtsson氏をお迎えしました．AIを活用した材料研究における今後の共同研究について，活発な意見交換を行いました．[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2128339550598766998)"
 
