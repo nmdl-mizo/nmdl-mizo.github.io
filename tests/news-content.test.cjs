@@ -37,14 +37,12 @@ for (const language of ['english', 'french']) {
   const cards = matter(fs.readFileSync(path.join(__dirname, '..', 'src', 'content', 'sections', language, 'testimonial.md'), 'utf8')).data.testimonials;
   const news = cards.filter((card) => card.name !== '2026. NEWS');
 
-  test(`${language}: start marker is first, unique, and nonempty`, () => {
+  test(`${language}: start marker is first and contains only the year label`, () => {
     assert.equal(cards[0].name, '2026. NEWS');
     assert.equal(cards.filter((card) => card.name === '2026. NEWS').length, 1);
     assert.equal(cards[0].avatar, '');
     assert.equal(cards[0].designation, '');
-    assert.match(cards[0].content, /START/);
-    assert.match(cards[0].content, language === 'english' ? /latest news/i : /最新ニュース/);
-    assert.match(cards[0].content, language === 'english' ? /own pace/i : /ペース/);
+    assert.equal(cards[0].content, '');
     assert.equal(cards.length, 11);
   });
 
@@ -55,7 +53,7 @@ for (const language of ['english', 'french']) {
     }
     assert.deepEqual(news.map((card) => card.name), [
       '2026, Dec.', '2026, Dec.', '2026, Dec.', '2026, Dec.',
-      ...Array(2).fill(language === 'english' ? '2026, Dec. (posted)' : '2026, Dec.（投稿）'),
+      ...Array(2).fill('2026, Dec.'),
       '2026, Nov.', '2026, Nov.', '2026, Oct.', '2026, Oct.',
     ]);
   });

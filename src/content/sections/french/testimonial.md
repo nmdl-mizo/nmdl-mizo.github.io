@@ -8,7 +8,7 @@ testimonials:
   - name: "2026. NEWS"
     designation: ""
     avatar: ""
-    content: "<b>START</b><br>最新ニュースを，ご自分のペースでご覧ください．"
+    content: ""
 
   - name: "2026, Dec."
     designation: ""
@@ -30,12 +30,12 @@ testimonials:
     avatar: ""
     content: "シドニーの<b>NeurIPS 2026 Workshops（AI4Science・AI4Materials）</b>に参加しました．[**X ↗**](https://x.com/nmdl_mizo/status/2133082893694153005)"
 
-  - name: "2026, Dec.（投稿）"
+  - name: "2026, Dec."
     designation: "研究室への来訪"
     avatar: ""
     content: "<b>NVIDIAの皆さまが来訪</b><br>Simon See氏（Global Head of NVIDIA AI Technology Center），Charles Cheung氏，Akihiro Kishimoto氏（Japan Lead Scientist）をはじめ，NVIDIAの皆さまをお迎えしました．AIを活用した材料研究における今後の共同研究に向けて，実りある議論を行いました．[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2128517722728280267)"
 
-  - name: "2026, Dec.（投稿）"
+  - name: "2026, Dec."
     designation: "研究室への来訪"
     avatar: ""
     content: "<b>スウェーデン・Chalmers工科大学からの来訪</b><br>スウェーデンのChalmers工科大学からAnders Hellman氏とIsak Bengtsson氏をお迎えしました．AIを活用した材料研究における今後の共同研究について，活発な意見交換を行いました．[**Xの投稿を見る ↗**](https://x.com/nmdl_mizo/status/2128339550598766998)"
