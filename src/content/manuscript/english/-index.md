@@ -127,7 +127,7 @@ draft: false
 
 1.  "Transient Detour and Cooperative Oxygen Exchange in the Polarization Switching of Ferroelectric Hf0.5Zr0.5O2"  
     **R. Sahashi**, **P. Y. Chen**, and **T. Mizoguchi**  
-    *ACS Appl. Electron. Mater.*, (2026) in press. [**arxiv**](https://arxiv.org/abs/2607.26597)  DOI:10.1021/acsaelm.6c01804
+    *ACS Appl. Electron. Mater.* (2026) 8 (21): 9657–9668. [**Article**](https://pubs.acs.org/aaembp/article/8/21/9657/5457640/Transient-Detour-and-Cooperative-Oxygen-Exchange), [**arxiv**](https://arxiv.org/abs/2607.26597)  DOI:10.1021/acsaelm.6c01804
 
 1.  "Decoding Dopant-Induced Electronic Modulation in Graphene via Region-Resolved Machine Learning of XANES"  
     **Y. Wang**, A. Varadwaj, **T. Mizoguchi**, and M. Kotsugi  
