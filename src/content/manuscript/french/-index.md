@@ -27,8 +27,9 @@ draft: false
     **R. Sahashi**, **P.-Y. Chen**, and **T. Mizoguchi**  
     Submitted [**arxiv**](https://arxiv.org/abs/2612.43176)
 
-1.  **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, **Y. Wang**, and **T. Mizoguchi**  
-    Submitted
+1.  "Structural Origin of Antiferroelectric-Ferroelectric Crossover in PbZrO<sub>3</sub> under Biaxial Strain with Machine-Learning Molecular Dynamics"  
+    **C.-L. Hsu**, **R. Sahashi**, **P.-Y. Chen**, **Y. Wang**, and **T. Mizoguchi**  
+    Submitted [**arxiv**](https://arxiv.org/abs/2612.47636)
 
 1.  "Finite-field molecular dynamics with machine-learning force fields: atomic-scale insights into the electric-field response of ferroelectrics and other dielectrics" (Invited Review)  
     **R. Sahashi**, **PY. Chen**, and **T. Mizoguchi**  
