@@ -8,7 +8,10 @@ draft: false
  <p align="right"> **Bold** *indicates Mizoguchi Lab. member.* </p>
  
 1.  **溝口照康**  
-    in preparation
+    in preparation (電子材料）
+
+1.  **溝口照康**  
+    in preparation (セラ協）
 
 1.  **K. Ueyama**, **I. Okuda**, and **T. Mizoguchi**  
     under preparation
@@ -21,7 +24,7 @@ draft: false
     現代化学，Submitted
 
 1.  **溝口照康**  
-    Submitted
+    Submitted（X線）
 
 1.  "Piezoelectric enhancement in ScAlN by Schottky vacancy pairs: Elastic softening and configuration-dependent polarization response"  
     **R. Sahashi**, **P.-Y. Chen**, and **T. Mizoguchi**  
